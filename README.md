@@ -14,20 +14,6 @@ pip install -r requirements-model.txt
 
 TabPFN downloads its pretrained weights the first time it runs.
 
-## Input files
-
-Three CSV files (UTF-8) with one row per patient. The commands below expect them in a folder named `data`.
-
-| File | Columns |
-|---|---|
-| `analysis_table.csv` | `patient_id`, `VTE` (1 or 0), `_tumor_nature` (`Malignant`, `Benign`, `Borderline`, `In situ` or `Not stated`), and one numeric column per candidate predictor |
-| `operation_dates.csv` | `patient_id`, `operation_date` (YYYY-MM-DD) |
-| `tumor_sites.csv` | `patient_id`, `tumor_site` (names as in `split_tumor_subsets.py`; several sites separated by `;`) |
-
-Predictor columns start with `clinical:` or `lab:`, for example `clinical:Age` or `lab:D-dimer`. Missing values stay
-empty. The blood-count indices (NLR, PLR, LMR, SII, SIRI, AISI) are calculated from `lab:Neutrophil count`,
-`lab:Lymphocyte count`, `lab:Monocyte count` and `lab:Platelet count`.
-
 ## Usage
 
 Run the commands from the repository folder, in this order.
