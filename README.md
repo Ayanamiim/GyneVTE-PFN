@@ -1,4 +1,4 @@
-# Predicting postoperative venous thromboembolism in gynecological tumour surgery with TabPFN
+# Explainable Deep Learning method using foundation model for Postoperative Venous Thromboembolism Prediction in Gynecological Tumor Surgery
 
 Code of the final models, their validation and the figures of the paper. The outcome is venous thromboembolism (VTE)
 within 30 days after surgery. The model is [TabPFN v2](https://github.com/PriorLabs/TabPFN); histogram-based gradient
