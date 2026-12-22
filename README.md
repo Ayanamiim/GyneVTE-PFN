@@ -70,19 +70,6 @@ Useful options:
 * `--sizes 50,20,10,5` (step 6): fit only these numbers of predictors.
 * `--help`: all options of a script.
 
-## Figures and tables of the paper
-
-| Paper | File | Script |
-|---|---|---|
-| Figure 2 | `results/validation/v1_roc_internal_vs_validation.png` | `score_validation.py` |
-| Figure 3A | `results/tabpfn/c09_shap_importance.png` | `tabpfn_large_vte.py` |
-| Figure 3B | `results/tabpfn/c10_shap_beeswarm.png` | `tabpfn_large_vte.py` |
-| Figure 4 | `results/masking/mk3_mask_top_auc_validation.png` | `mask_validation_tabpfn.py` |
-| Figure 5 | `results/elimination/fr1_auc_by_feature_count.png` | `feature_reduction_tabpfn.py` |
-| Table 3 | `results/tabpfn/tabpfn_chunked_results.xlsx`, sheet `Thresholds_test` | `tabpfn_large_vte.py` |
-| Table 4 | `results/site/Table_site_temporal_2025_2026.xlsx` | `site_temporal_table.py` |
-| TabPFN against HGB | `results/validation/temporal_validation.xlsx`, sheet `Comparison` | `score_validation.py` |
-
 ## Scripts
 
 | Script in `analysis/` | Purpose |
